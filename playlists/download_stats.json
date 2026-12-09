@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-08T17:57:15.543318",
+  "timestamp": "2026-12-09T03:34:08.413546",
   "total": 8,
-  "success": 5,
+  "success": 4,
   "results": {
     "dimonovich_tv.m3u": {
       "url": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV",
       "success": true,
       "info": {
-        "size": 451451,
+        "size": 451166,
         "status": "success"
       }
     },
@@ -61,10 +61,10 @@
     },
     "iptv_scraper.m3u": {
       "url": "https://gitverse.ru/api/repos/iptvm3u/iptv-scraper/raw/branch/master/iptv%2Fall_in_one.m3u",
-      "success": true,
+      "success": false,
       "info": {
-        "size": 102023,
-        "status": "success"
+        "status": "error",
+        "error": "429 Client Error: Too Many Requests for url: https://gitverse.ru/api/repos/iptvm3u/iptv-scraper/raw/branch/master/iptv%2Fall_in_one.m3u"
       }
     }
   }
