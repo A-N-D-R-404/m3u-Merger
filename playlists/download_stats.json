@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T09:52:23.953262",
+  "timestamp": "2026-12-16T05:46:18.380330",
   "total": 8,
   "success": 5,
   "results": {
@@ -55,7 +55,7 @@
       "url": "https://raw.githubusercontent.com/bugsfreeweb/LiveTVCollector/refs/heads/main/LiveTV/Russia/LiveTV.m3u",
       "success": true,
       "info": {
-        "size": 288886,
+        "size": 288967,
         "status": "success"
       }
     },
