@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T05:31:49.588929",
+  "timestamp": "2026-12-23T13:26:55.495491",
   "total": 8,
   "success": 5,
   "results": {
@@ -7,7 +7,7 @@
       "url": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV",
       "success": true,
       "info": {
-        "size": 433667,
+        "size": 442527,
         "status": "success"
       }
     },
@@ -16,7 +16,7 @@
       "success": false,
       "info": {
         "status": "error",
-        "error": "HTTPConnectionPool(host='iptvshams.ru', port=80): Max retries exceeded with url: /ShamsTV.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='iptvshams.ru', port=80): Failed to resolve 'iptvshams.ru' ([Errno -3] Temporary failure in name resolution)\"))"
+        "error": "HTTPConnectionPool(host='iptvshams.ru', port=80): Max retries exceeded with url: /ShamsTV.m3u8 (Caused by NameResolutionError(\"HTTPConnection(host='iptvshams.ru', port=80): Failed to resolve 'iptvshams.ru' ([Errno -2] Name or service not known)\"))"
       }
     },
     "iptv_ru.m3u": {
