@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:43:47.422276+03:00",
+  "generated": "2026-12-24T08:36:33.647838+03:00",
   "input_dir": "./playlists",
   "output_file": "./output/merged.m3u",
   "total_files": 5,
@@ -58,7 +58,7 @@
     "playlists/loganet_tv.m3u": 71652,
     "playlists/zabava_ef.m3u": 20372,
     "playlists/dimonovich_tv.m3u": 506429,
-    "playlists/bugsfreeweb.m3u": 305630
+    "playlists/bugsfreeweb.m3u": 305644
   },
-  "output_size": 845728
+  "output_size": 845742
 }
