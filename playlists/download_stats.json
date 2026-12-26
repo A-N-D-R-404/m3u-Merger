@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T12:43:16.378497",
+  "timestamp": "2026-12-26T21:35:15.991617",
   "total": 8,
   "success": 5,
   "results": {
@@ -7,7 +7,7 @@
       "url": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV",
       "success": true,
       "info": {
-        "size": 470243,
+        "size": 444507,
         "status": "success"
       }
     },
