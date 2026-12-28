@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-28T00:59:49.539005+03:00",
+  "generated": "2026-12-28T08:39:41.108445+03:00",
   "input_dir": "./playlists",
   "output_file": "./output/merged.m3u",
   "total_files": 5,
-  "total_channels": 5178,
-  "unique_channels": 4327,
+  "total_channels": 5176,
+  "unique_channels": 4325,
   "duplicates_removed": 851,
   "excluded_channels": 785,
   "excluded_groups": [
@@ -45,20 +45,20 @@
     "Казахстан",
     "Республика Крым"
   ],
-  "archive_channels": 309,
+  "archive_channels": 200,
   "sources": {
-    "iptv_scraper.m3u": 708,
-    "loganet_tv.m3u": 470,
     "zabava_ef.m3u": 112,
+    "bugsfreeweb.m3u": 2176,
+    "iptv_scraper.m3u": 708,
     "dimonovich_tv.m3u": 2495,
-    "bugsfreeweb.m3u": 2178
+    "loganet_tv.m3u": 470
   },
   "file_sizes": {
-    "playlists/iptv_scraper.m3u": 111196,
-    "playlists/loganet_tv.m3u": 71652,
     "playlists/zabava_ef.m3u": 20372,
+    "playlists/bugsfreeweb.m3u": 301139,
+    "playlists/iptv_scraper.m3u": 111196,
     "playlists/dimonovich_tv.m3u": 481828,
-    "playlists/bugsfreeweb.m3u": 301427
+    "playlists/loganet_tv.m3u": 71652
   },
-  "output_size": 816691
+  "output_size": 760175
 }
