@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T08:44:15.594282+03:00",
+  "generated": "2026-12-30T16:55:26.986102+03:00",
   "input_dir": "./playlists",
   "output_file": "./output/merged.m3u",
   "total_files": 5,
-  "total_channels": 5231,
-  "unique_channels": 4373,
-  "duplicates_removed": 858,
+  "total_channels": 5236,
+  "unique_channels": 4379,
+  "duplicates_removed": 857,
   "excluded_channels": 785,
   "excluded_groups": [
     "🔺 INFO 🔺",
@@ -48,17 +48,17 @@
   "archive_channels": 309,
   "sources": {
     "iptv_scraper.m3u": 708,
-    "loganet_tv.m3u": 455,
+    "loganet_tv.m3u": 458,
     "zabava_ef.m3u": 112,
-    "dimonovich_tv.m3u": 2563,
+    "dimonovich_tv.m3u": 2565,
     "bugsfreeweb.m3u": 2178
   },
   "file_sizes": {
     "playlists/iptv_scraper.m3u": 111196,
-    "playlists/loganet_tv.m3u": 60455,
+    "playlists/loganet_tv.m3u": 60766,
     "playlists/zabava_ef.m3u": 20372,
-    "playlists/dimonovich_tv.m3u": 487094,
+    "playlists/dimonovich_tv.m3u": 487719,
     "playlists/bugsfreeweb.m3u": 301335
   },
-  "output_size": 818333
+  "output_size": 819353
 }

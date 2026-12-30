@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T05:44:15.442243",
+  "timestamp": "2026-12-30T13:55:26.891155",
   "total": 8,
   "success": 5,
   "results": {
@@ -7,7 +7,7 @@
       "url": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV",
       "success": true,
       "info": {
-        "size": 449264,
+        "size": 449886,
         "status": "success"
       }
     },
@@ -47,7 +47,7 @@
       "url": "https://loganettv.github.io/playlists/all.m3u",
       "success": true,
       "info": {
-        "size": 54957,
+        "size": 55266,
         "status": "success"
       }
     },
