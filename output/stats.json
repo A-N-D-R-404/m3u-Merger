@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T17:09:53.597379+03:00",
+  "generated": "2027-01-01T02:19:08.082780+03:00",
   "input_dir": "./playlists",
   "output_file": "./output/merged.m3u",
   "total_files": 5,
@@ -54,11 +54,11 @@
     "bugsfreeweb.m3u": 2179
   },
   "file_sizes": {
-    "playlists/dimonovich_tv.m3u": 487714,
+    "playlists/dimonovich_tv.m3u": 487405,
     "playlists/iptv_scraper.m3u": 111196,
     "playlists/loganet_tv.m3u": 61900,
     "playlists/zabava_ef.m3u": 20372,
     "playlists/bugsfreeweb.m3u": 301432
   },
-  "output_size": 821880
+  "output_size": 821573
 }
