@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T05:36:18.211596",
+  "timestamp": "2027-01-02T13:19:53.273749",
   "total": 8,
   "success": 5,
   "results": {
@@ -7,7 +7,7 @@
       "url": "https://raw.githubusercontent.com/Dimonovich/TV/Dimonovich/FREE/TV",
       "success": true,
       "info": {
-        "size": 449581,
+        "size": 449577,
         "status": "success"
       }
     },
@@ -63,7 +63,7 @@
       "url": "https://gitverse.ru/api/repos/iptvm3u/iptv-scraper/raw/branch/master/iptv%2Fall_in_one.m3u",
       "success": true,
       "info": {
-        "size": 102998,
+        "size": 103128,
         "status": "success"
       }
     }
